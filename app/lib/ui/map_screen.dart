@@ -936,11 +936,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
                     ),
                 ],
               ),
-              const RichAttributionWidget(
-                attributions: [
-                  TextSourceAttribution('© OpenStreetMap-Mitwirkende'),
-                  TextSourceAttribution('OpenTopoMap (CC-BY-SA)'),
-                ],
+              ExpandableAttributionLayer(
+                expandedBuilder: (context) => const Text(
+                  '© OpenStreetMap-Mitwirkende · OpenTopoMap (CC-BY-SA)',
+                ),
               ),
             ],
           ),
